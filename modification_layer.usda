@@ -1,0 +1,10 @@
+#usda 1.0
+
+over "World"
+{
+    over "Cube"
+    {
+        double3 xformOp:translate = (0, 5, 0)
+    }
+}
+

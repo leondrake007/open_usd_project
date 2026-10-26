@@ -1,0 +1,65 @@
+| Property tested | Expected | Observed | Result |
+|---|---|---|---|
+| Object count | 3 | 3 | Preserved |
+| Object names | Cube, Sphere, Cylinder | All three found | Preserved |
+| Cube position | (0, 0, 0) | (0, 0, 0) | Preserved |
+| Sphere position | (3, 0, 0) | (3, 0, 0) | Preserved |
+| Cylinder position | (-3, 0, 0) | (-3, 0, 0) | Preserved |
+
+
+
+
+| Property | Original | After GLB import | Result |
+|---|---|---|---|
+| Object count | 3 | 3 | Preserved |
+| Object names | Cube, Cylinder, Sphere | All three retained | Preserved |
+| Cube geometry | 8 vertices, 12 triangular faces | 8 vertices, 12 triangular faces | Preserved |
+| Cylinder geometry | 66 vertices, 128 triangular faces | 66 vertices, 128 triangular faces | Preserved |
+| Sphere geometry | 162 vertices, 320 triangular faces | 162 vertices, 320 triangular faces | Preserved |
+
+
+| Object | Property | Original value | Imported value | Result |
+|---|---|---|---|---|
+| Cube | Position | (0, 0, 0) | (0, 0, 0) | Preserved |
+| Cube | Rotation | (0°, 0°, 30°) | (0°, 0°, 30°) | Preserved |
+| Cube | Scale | (1, 1, 1) | (1, 1, 1) | Preserved |
+| Cylinder | Position | (-3, 0, 0) | (-3, 0, 0) | Preserved |
+| Cylinder | Rotation | (0°, 0°, 0°) | (0°, 0°, 0°) | Preserved |
+| Cylinder | Scale | (1, 0.8, 1) | (1, 0.8, 1) | Preserved |
+| Sphere | Position | (3, 0, 0) | (3, 0, 0) | Preserved |
+| Sphere | Rotation | (0°, 45°, 0°) | (0°, 45°, 0°) | Preserved |
+| Sphere | Scale | (1.2, 1.2, 1.2) | (1.2, 1.2, 1.2) | Preserved |
+
+
+| Object | Expected colour | Imported sample | Result |
+|---|---|---|---|
+| Cube | Red | Red | Preserved |
+| Cylinder | Blue | Blue | Preserved |
+| Sphere | Green | Green | Preserved |
+
+
+
+
+
+
+
+Roundtrip
+
+| Property | Cube | Cylinder | Sphere |
+|---|---|---|---|
+| Vertex count preserved | Yes | Yes | Yes |
+| Vertex coordinates preserved | Yes | Yes | Yes |
+| Face counts preserved | Yes | Yes | Yes |
+| Face indices preserved | Yes | Yes | Yes |
+| Position preserved | Yes | Yes | Yes |
+| Rotation preserved | Yes | Yes | Yes |
+| Scale preserved | Yes | Yes | Yes |
+| Sampled vertex colour preserved | Yes | Yes | Yes |
+
+
+
+| Object | Original metadata | Reconstructed USD metadata | Result |
+|---|---|---|---|
+| Cube | `original_Cube` | None | Not preserved |
+| Cylinder | `original_Cylinder` | None | Not preserved |
+| Sphere | `original_Sphere` | None | Not preserved |
